@@ -375,7 +375,6 @@ require __DIR__ . '/includes/navbar.php';
                                 name="message"
                                 rows="5"
                                 required
-                                maxlength="2000"
                                 placeholder="Tell me about the role, team, or project..."
                             ><?= e($contactOld['message']) ?></textarea>
                         </div>

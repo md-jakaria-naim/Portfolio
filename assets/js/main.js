@@ -146,8 +146,8 @@
                 return;
             }
 
-            if (message.length < 10) {
-                showFeedback(false, 'Please enter a message of at least 10 characters.');
+            if (message.length === 0) {
+                showFeedback(false, 'Please enter a message.');
                 messageInput.focus();
                 return;
             }

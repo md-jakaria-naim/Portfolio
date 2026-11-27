@@ -86,8 +86,8 @@ if (preg_match('/[\r\n]/', $name) || preg_match('/[\r\n]/', $email)) {
     respond_contact(false, 'Invalid characters detected in input.', 422, $isAjax, $oldInput);
 }
 
-if ($message === '' || mb_strlen($message) < 10 || mb_strlen($message) > 2000) {
-    respond_contact(false, 'Please enter a message between 10 and 2000 characters.', 422, $isAjax, $oldInput);
+if ($message === '') {
+    respond_contact(false, 'Please enter a message.', 422, $isAjax, $oldInput);
 }
 
 // 5. Deliver via PHP mail() if configured, and log safely locally

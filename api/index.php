@@ -458,10 +458,10 @@ require dirname(__DIR__) . '/includes/navbar.php';
                           method="POST"
                           novalidate>
 
-                        <!-- Replace with your NEW Web3Forms Access Key -->
+                        <!-- Web3Forms Access Key -->
                         <input type="hidden"
                                name="access_key"
-                               value="YOUR_NEW_ACCESS_KEY">
+                               value="c4a2781e-a8f1-4da2-bcbb-d1ae30e6e683">
 
                         <input type="hidden"
                                name="subject"
@@ -523,7 +523,6 @@ require dirname(__DIR__) . '/includes/navbar.php';
                                 name="message"
                                 rows="5"
                                 required
-                                maxlength="2000"
                                 placeholder="Tell me about the role, team, or project..."
                             ></textarea>
                         </div>
