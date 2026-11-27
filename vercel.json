@@ -1,4 +1,3 @@
-
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
@@ -12,8 +11,24 @@
       "dest": "/assets/$1"
     },
     {
-      "src": "/(.*)",
-      "dest": "/api/$1"
+      "src": "/",
+      "dest": "/api/index.php"
+    },
+    {
+      "src": "/index\\.php",
+      "dest": "/api/index.php"
+    },
+    {
+      "src": "/project\\.php",
+      "dest": "/api/project.php"
+    },
+    {
+      "src": "/contact\\.php",
+      "dest": "/api/contact.php"
+    },
+    {
+      "src": "/download-cv\\.php",
+      "dest": "/api/download-cv.php"
     }
   ]
 }

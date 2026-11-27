@@ -32,7 +32,7 @@ declare(strict_types=1);
     </div>
 </div>
 
-<script src="assets/js/main.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
 </body>
 </html>
 

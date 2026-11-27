@@ -32,7 +32,7 @@ $metaDescription = $pageDescription ?? SITE_DESCRIPTION;
     <meta name="twitter:description" content="<?= e($metaDescription) ?>">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 
     <!-- Typography: Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,8 +52,8 @@ $metaDescription = $pageDescription ?? SITE_DESCRIPTION;
     </script>
 
     <!-- Stylesheets -->
-<link rel="stylesheet" href="/Portfolio/assets/css/style.css">
-<link rel="stylesheet" href="/Portfolio/assets/css/responsive.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
