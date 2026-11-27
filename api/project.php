@@ -1,8 +1,8 @@
 <?php
 declare(strict_types=1);
 
-require_once __DIR__ . '/config/config.php';
-require_once __DIR__ . '/data/projects.php';
+require_once dirname(__DIR__) . '/config/config.php';
+require_once dirname(__DIR__) . '/data/projects.php';
 
 $projectId = isset($_GET['id']) ? trim((string) $_GET['id']) : '';
 $project = $projectId !== '' ? find_project_by_id($projects, $projectId) : null;
@@ -18,8 +18,8 @@ if ($project === null) {
     $pageDescription = $project['description'];
 }
 
-require __DIR__ . '/includes/head.php';
-require __DIR__ . '/includes/navbar.php';
+require dirname(__DIR__) . '/includes/head.php';
+require dirname(__DIR__) . '/includes/navbar.php';
 ?>
 
 <main id="main-content" class="case-study-page">
@@ -151,5 +151,5 @@ require __DIR__ . '/includes/navbar.php';
     </div>
 </main>
 
-<?php require __DIR__ . '/includes/footer.php'; ?>
+<?php require dirname(__DIR__) . '/includes/footer.php'; ?>
 

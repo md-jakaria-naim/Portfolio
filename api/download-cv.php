@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-require_once __DIR__ . '/config/config.php';
+require_once dirname(__DIR__) . '/config/config.php';
 
 /**
  * CV Download Endpoint
@@ -21,8 +21,8 @@ if (is_file(CV_FILE_PATH) && is_readable(CV_FILE_PATH)) {
 $isHome = false;
 $pageTitle = 'CV Not Uploaded Yet | ' . SITE_NAME;
 $pageDescription = 'CV download endpoint for MD. Jakaria Naim.';
-require __DIR__ . '/includes/head.php';
-require __DIR__ . '/includes/navbar.php';
+require dirname(__DIR__) . '/includes/head.php';
+require dirname(__DIR__) . '/includes/navbar.php';
 ?>
 
 <main id="main-content" class="case-study-page">
@@ -37,5 +37,5 @@ require __DIR__ . '/includes/navbar.php';
     </div>
 </main>
 
-<?php require __DIR__ . '/includes/footer.php'; ?>
+<?php require dirname(__DIR__) . '/includes/footer.php'; ?>
 
