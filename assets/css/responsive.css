@@ -1,15 +1,35 @@
 /* ==========================================================================
-   Responsive Styles — Laptop, Tablet & Mobile
+   Responsive Styles — Desktop, Laptop, Tablet & Mobile
    ========================================================================== */
 
+/* Prevent grid children from forcing horizontal overflow on narrow viewports */
+.hero-grid > *,
+.about-grid > *,
+.contact-grid > *,
+.case-study-grid > *,
+.featured-projects-grid > *,
+.more-projects-grid > *,
+.achievements-layout > * {
+    min-width: 0;
+}
+
 @media (max-width: 1024px) {
+    .section {
+        padding: 72px 0;
+    }
+
+    .hero {
+        padding: 68px 0 76px;
+    }
+
     .hero-grid {
         grid-template-columns: 1fr;
         gap: 36px;
     }
 
     .hero-visual {
-        max-width: 560px;
+        max-width: 600px;
+        width: 100%;
     }
 
     .project-card--featured {
@@ -19,7 +39,7 @@
     .project-media {
         border-right: none;
         border-bottom: 1px solid var(--border);
-        max-height: 300px;
+        max-height: 320px;
     }
 
     .more-projects-grid {
@@ -38,6 +58,9 @@
 @media (max-width: 860px) {
     .nav-toggle {
         display: flex;
+        width: 44px;
+        height: 44px;
+        padding: 0 10px;
     }
 
     .nav-menu {
@@ -45,12 +68,15 @@
         top: var(--nav-height);
         left: 0;
         right: 0;
+        max-height: calc(100dvh - var(--nav-height));
+        overflow-y: auto;
         background-color: var(--bg-primary);
         border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
         flex-direction: column;
-        align-items: flex-start;
-        padding: 20px 24px 28px;
-        gap: 20px;
+        align-items: stretch;
+        padding: 16px 24px 28px;
+        gap: 18px;
         transform: translateY(-110%);
         opacity: 0;
         pointer-events: none;
@@ -66,23 +92,40 @@
 
     .nav-links {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 6px;
+        align-items: stretch;
+        gap: 0;
         width: 100%;
     }
 
     .nav-link {
         display: block;
         width: 100%;
-        padding: 10px 0;
-        font-size: 1rem;
+        padding: 13px 4px;
+        font-size: 1.02rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links li:last-child .nav-link {
+        border-bottom: none;
     }
 
     .nav-actions {
         width: 100%;
-        padding-top: 10px;
-        border-top: 1px solid var(--border);
+        padding-top: 8px;
+        display: flex;
         flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav-actions .icon-btn {
+        width: 42px;
+        height: 42px;
+    }
+
+    .nav-actions .btn {
+        flex: 1;
+        min-height: 42px;
     }
 
     .nav-toggle[aria-expanded="true"] .hamburger-line:nth-child(1) {
@@ -110,12 +153,20 @@
 }
 
 @media (max-width: 640px) {
+    :root {
+        --nav-height: 64px;
+    }
+
     .section {
-        padding: 64px 0;
+        padding: 56px 0;
+    }
+
+    .section-header {
+        margin-bottom: 32px;
     }
 
     .hero {
-        padding: 56px 0 68px;
+        padding: 44px 0 56px;
     }
 
     .container {
@@ -125,8 +176,19 @@
     .quick-info-grid,
     .more-projects-grid,
     .achievements-grid,
-    .repo-grid {
+    .repo-grid,
+    .skills-grid {
         grid-template-columns: 1fr;
+    }
+
+    .project-media {
+        min-height: 200px;
+        max-height: 240px;
+    }
+
+    /* Always show subtle zoom hint on touch devices where hover isn't used */
+    .project-zoom-hint {
+        opacity: 0.92;
     }
 
     .edu-top {
@@ -146,9 +208,62 @@
         padding: 20px;
     }
 
+    .contact-value {
+        overflow-wrap: anywhere;
+    }
+
     .footer-inner {
         flex-direction: column;
         align-items: flex-start;
     }
+
+    .lightbox {
+        padding: 12px;
+    }
+
+    .lightbox-content {
+        max-width: 96vw;
+    }
+
+    .lightbox-content img {
+        max-height: 78dvh;
+    }
+
+    .lightbox-close {
+        top: 12px;
+        right: 12px;
+        width: 44px;
+        height: 44px;
+    }
+
+    .back-to-top {
+        right: 16px;
+        bottom: 16px;
+    }
 }
 
+@media (max-width: 440px) {
+    .brand-name {
+        font-size: 0.86rem;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-cta .btn {
+        width: 100%;
+        min-height: 44px;
+    }
+
+    .project-actions .btn {
+        flex: 1 1 auto;
+        min-height: 40px;
+    }
+
+    .code-card-body {
+        padding: 14px;
+        font-size: 0.76rem;
+    }
+}

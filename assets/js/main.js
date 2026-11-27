@@ -8,14 +8,27 @@
 (function () {
     'use strict';
 
-    // 1. Sticky Header Scroll State
+    // 1. Sticky Header Scroll State & Back-to-Top Button
     const header = document.querySelector('.site-header');
-    if (header) {
-        const updateHeader = () => {
-            header.classList.toggle('is-scrolled', window.scrollY > 12);
+    const backToTopBtn = document.getElementById('back-to-top');
+    if (header || backToTopBtn) {
+        const updateScrollUI = () => {
+            const y = window.scrollY;
+            if (header) {
+                header.classList.toggle('is-scrolled', y > 12);
+            }
+            if (backToTopBtn) {
+                backToTopBtn.classList.toggle('is-visible', y > 500);
+            }
         };
-        updateHeader();
-        window.addEventListener('scroll', updateHeader, { passive: true });
+        updateScrollUI();
+        window.addEventListener('scroll', updateScrollUI, { passive: true });
+    }
+
+    if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
     }
 
     // 2. Mobile Navigation Toggle
@@ -35,6 +48,16 @@
 
         navMenu.querySelectorAll('a').forEach((link) => {
             link.addEventListener('click', closeMenu);
+        });
+
+        document.addEventListener('click', (event) => {
+            if (
+                navMenu.classList.contains('is-open') &&
+                !navMenu.contains(event.target) &&
+                !navToggle.contains(event.target)
+            ) {
+                closeMenu();
+            }
         });
 
         document.addEventListener('keydown', (event) => {
