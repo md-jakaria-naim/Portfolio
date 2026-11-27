@@ -476,6 +476,30 @@ textarea {
     color: var(--text-muted);
 }
 
+/* Hero Profile Photo */
+.hero-visual {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-photo-frame {
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border-strong);
+    background-color: var(--surface);
+    box-shadow: var(--shadow-md);
+}
+
+.hero-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
 /* Hero Code Card */
 .code-card {
     background-color: var(--surface);

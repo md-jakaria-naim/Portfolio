@@ -28,8 +28,9 @@
     }
 
     .hero-visual {
-        max-width: 600px;
+        max-width: 340px;
         width: 100%;
+        justify-content: center;
     }
 
     .project-card--featured {

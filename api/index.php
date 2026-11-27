@@ -96,29 +96,15 @@ require dirname(__DIR__) . '/includes/navbar.php';
                 </div>
             </div>
 
-            <!-- Developer Profile Card -->
-            <aside class="hero-visual" aria-label="Developer Summary Card">
-                <div class="code-card">
-
-                    <div class="code-card-header">
-                        <div class="window-dots" aria-hidden="true">
-                            <span></span><span></span><span></span>
-                        </div>
-                        <span class="code-filename">developer.json</span>
-                    </div>
-
-                    <pre class="code-card-body"><code>{
-  <span class="tok-key">"name"</span>: <span class="tok-str">"MD. Jakaria Naim"</span>,
-  <span class="tok-key">"degree"</span>: <span class="tok-str">"B.Sc. in CSE (AIUB)"</span>,
-  <span class="tok-key">"focus"</span>: [
-    <span class="tok-str">"Full-Stack Web Apps"</span>,
-    <span class="tok-str">"Database Systems"</span>,
-    <span class="tok-str">"Applied AI / ML"</span>
-  ],
-  <span class="tok-key">"stack"</span>: [<span class="tok-str">"PHP"</span>, <span class="tok-str">"Python"</span>, <span class="tok-str">"FastAPI"</span>, <span class="tok-str">"PostgreSQL"</span>, <span class="tok-str">"MySQL"</span>],
-  <span class="tok-key">"seeking"</span>: <span class="tok-str">"Software / Web / AI-ML Internship"</span>
-}</code></pre>
-
+            <!-- Profile Photo -->
+            <aside class="hero-visual" aria-label="Profile Photo">
+                <div class="hero-photo-frame">
+                    <img
+                        src="/assets/images/profile/jakaria-naim.jpg"
+                        alt="MD. Jakaria Naim — Computer Science &amp; Engineering Student"
+                        width="420"
+                        height="520"
+                    >
                 </div>
             </aside>
 
